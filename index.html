@@ -7,7 +7,7 @@
 <meta name="description" content="Kripesh — Melbourne-based videographer and builder. Founder of KRIPSKLICK. Video production, web tools, and apps for local businesses.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy-deep:#060B1A;
@@ -19,7 +19,7 @@
   --rec-red-bright:#C43B4E;
   --ink:#EDE9E1;
   --ink-dim:#8D99B8;
-  --serif:'Fraunces',serif;
+  --serif:'Marcellus',Georgia,serif;
   --sans:'Instrument Sans',sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -59,7 +59,7 @@ img{max-width:100%;display:block}
 /* ---------- Nav ---------- */
 nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(6,11,26,.7);backdrop-filter:blur(14px)}
 .nav-inner{max-width:1080px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between}
-.logo{font-family:var(--serif);font-size:1.25rem;font-weight:600;letter-spacing:.02em}
+.logo{font-family:var(--serif);font-size:1.3rem;font-weight:400;letter-spacing:.02em}
 .logo .dot{color:var(--rec-red-bright)}
 .nav-links{display:flex;gap:28px;font-size:.9rem;color:var(--ink-dim)}
 .nav-links a{transition:color .2s}
@@ -83,8 +83,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--rec-red-bright);out
 
 /* ---------- Hero ---------- */
 header{min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;position:relative}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.8rem,8vw,5.6rem);line-height:1.03;letter-spacing:-.02em;max-width:15ch}
-h1 em{font-style:italic;font-weight:400;color:var(--rec-red-bright)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,8vw,5.6rem);line-height:1.03;letter-spacing:-.02em;max-width:15ch}
+h1 em{font-style:italic;font-weight:700;color:var(--rec-red-bright)}
 .hero-sub{margin-top:28px;max-width:54ch;color:var(--ink-dim);font-size:1.12rem}
 .hero-ctas{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap}
 .bar{position:absolute;left:0;right:0;height:clamp(28px,6vh,54px);z-index:1;pointer-events:none}
@@ -94,8 +94,8 @@ h1 em{font-style:italic;font-weight:400;color:var(--rec-red-bright)}
 /* ---------- Sections ---------- */
 section{padding:clamp(72px,10vw,120px) 0;position:relative}
 .eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rec-red-bright);font-weight:600;margin-bottom:18px}
-h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,4.5vw,2.9rem);line-height:1.14;letter-spacing:-.01em;max-width:22ch;margin-bottom:28px}
-h2 em{font-style:italic;font-weight:400;color:var(--rec-red-bright)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,4.5vw,2.9rem);line-height:1.14;letter-spacing:-.01em;max-width:22ch;margin-bottom:28px}
+h2 em{font-style:italic;font-weight:700;color:var(--rec-red-bright)}
 .lede{color:var(--ink-dim);max-width:62ch}
 .lede strong{color:var(--ink);font-weight:600}
 
@@ -112,7 +112,7 @@ h2 em{font-style:italic;font-weight:400;color:var(--rec-red-bright)}
 .app-card{border:1px solid var(--navy-line);border-radius:10px;background:rgba(17,31,64,.55);backdrop-filter:blur(6px);padding:32px;position:relative;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s}
 .app-card:hover{transform:translateY(-4px);border-color:var(--navy-glow);box-shadow:0 0 40px rgba(44,74,140,.35), 0 16px 40px rgba(0,0,0,.4)}
 .app-tag{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rec-red-bright);font-weight:600}
-.app-card h3{font-family:var(--serif);font-weight:600;font-size:1.45rem;margin:12px 0 10px}
+.app-card h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;margin:12px 0 10px}
 .app-card p{color:var(--ink-dim);font-size:.95rem}
 .app-card.soon{border-style:dashed;background:transparent}
 .app-card.soon .app-tag{color:var(--ink-dim)}
@@ -124,6 +124,15 @@ h2 em{font-style:italic;font-weight:400;color:var(--rec-red-bright)}
 .kk-services li{padding:10px 0;border-bottom:1px solid var(--navy-line);display:flex;gap:12px;align-items:baseline}
 .kk-services li:last-child{border-bottom:none}
 .kk-services .rec-sm{width:7px;height:7px;border-radius:50%;background:var(--rec-red-bright);flex-shrink:0;position:relative;top:-2px}
+
+
+/* Watch */
+.watch-card{border:1px solid var(--navy-line);border-radius:12px;background:radial-gradient(520px 260px at 100% 0%, rgba(44,74,140,.28), transparent 60%),rgba(17,31,64,.6);backdrop-filter:blur(6px);padding:clamp(28px,5vw,52px);display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,40px);align-items:center}
+.watch-play{width:clamp(72px,12vw,104px);height:clamp(72px,12vw,104px);border-radius:50%;border:1px solid rgba(237,233,225,.3);background:radial-gradient(circle at 30% 30%, rgba(166,41,58,.55), rgba(12,23,48,.8));display:grid;place-items:center;box-shadow:0 0 50px rgba(44,74,140,.45);transition:transform .3s cubic-bezier(.2,.8,.2,1), box-shadow .3s}
+.watch-card:hover .watch-play{transform:scale(1.06);box-shadow:0 0 70px rgba(44,74,140,.65)}
+.watch-play svg{width:34%;height:34%;margin-left:6%;fill:var(--ink)}
+.watch-card h2{margin-bottom:12px}
+.watch-card .lede{margin-bottom:24px}
 
 /* Contact */
 .contact-inner{text-align:center;max-width:640px;margin:0 auto}
@@ -148,7 +157,7 @@ footer{padding:32px 0;color:var(--ink-dim);font-size:.85rem;position:relative}
   html{scroll-behavior:auto}
 }
 @media (max-width:820px){
-  .about-grid,.kk{grid-template-columns:1fr}
+  .about-grid,.kk,.watch-card{grid-template-columns:1fr}
   .apps-grid{grid-template-columns:1fr}
   .nav-links{display:none}
   body{font-size:16px}
@@ -171,6 +180,7 @@ footer{padding:32px 0;color:var(--ink-dim);font-size:.85rem;position:relative}
     <a href="#top" class="logo">Kripesh<span class="dot">.</span></a>
     <div class="nav-links">
       <a href="#about">About</a>
+      <a href="#watch">Watch</a>
       <a href="#apps">Apps</a>
       <a href="#kripsklick">KRIPSKLICK</a>
       <a href="#contact">Contact</a>
@@ -205,6 +215,20 @@ footer{padding:32px 0;color:var(--ink-dim);font-size:.85rem;position:relative}
       <div class="fact"><span class="k">Craft</span><span class="v">Videography · Editing · Web apps</span></div>
       <div class="fact"><span class="k">Studio</span><span class="v">KRIPSKLICK</span></div>
       <div class="fact"><span class="k">Kit</span><span class="v">DJI Osmo Pocket 4 · DaVinci Resolve</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="watch">
+  <div class="wrap">
+    <div class="watch-card reveal">
+      <div class="watch-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg></div>
+      <div>
+        <div class="eyebrow">YouTube</div>
+        <h2>Watch <em>the latest.</em></h2>
+        <p class="lede">New videos, behind-the-scenes shoots and the things I'm building. Everything lands on the channel first.</p>
+        <a class="btn solid" href="https://www.youtube.com/@kripesh_neupane" target="_blank" rel="noopener"><span class="rec"></span>Visit the channel</a>
+      </div>
     </div>
   </div>
 </section>
@@ -298,4 +322,3 @@ if(!reduced){
 
 </body>
 </html>
-<!-- deployed 2026-12-25T07:30Z -->
